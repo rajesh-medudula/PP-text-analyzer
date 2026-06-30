@@ -8,12 +8,22 @@
 </head>
 <body>
   <main class="main">
-    <h1>Text Analyzer</h1>
     <section class="hero">
-      <div class="user-text">Textarea</div>
-      <button class="primary-btn" id="btn-clear">Clear Text</button>
-      <button class="secondary-btn" id="btn-cpy">Copy Text</button>
+      <h1 class="title">Text Analyzer</h1>
+      <div contenteditable="true" data-placeholder="Type something here..." class="user-text" id="user-input"></div>
+      <div class="stats-container">
+        <ul class="stats-list">
+          <li>Character Count: <strong>0000</strong></li>
+          <li>Word Count: <strong>0000</strong></li>
+          <li>Character Count (excluding spaces): <strong>0000</strong></li>
+        </ul>
+      </div>
+      <div class="btns-container">
+      <button class="primary-btn" id="btn-clear">CLEAR TEXT</button>
+      <button class="secondary-btn" id="btn-cpy">COPY TEXT</button>
+      </div>
     </section>
+    <hr>
     <section class="about">
       <h2>About Text Analyzer</h2>
       <div class="about-text-analyzer">

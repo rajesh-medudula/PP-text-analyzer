@@ -6,6 +6,10 @@
   box-sizing: border-box;
 }
 
+a {
+  color: inherit;
+}
+
 :root {
   /* Font Family */
   --ff-primary: "Inter", sans-serif;
@@ -40,6 +44,12 @@ body {
   color: var(--dark-wild);
 }
 
+.header {
+  text-align: center;
+  margin-block: 0.5rem;
+  color: var(--secondary-bg);
+}
+
 section {
   background-color: var(--secondary-bg);
   padding: 1rem;
@@ -70,6 +80,8 @@ section {
   padding: 1rem;
   outline: none;
   margin-block: 2rem;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 
 .user-text[data-placeholder]:empty::before {
@@ -80,8 +92,25 @@ section {
 .user-text:focus {
   border-color: var(--dark-wild);
 }
+/* notification */
+.notif {
+  padding-top: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.notif span {
+  display: none;
+  margin-block: 3px;
+}
 
 /* btns */
+.btns-container {
+  display: flex;
+  flex-direction: column;
+  margin: 1rem;
+}
+
 .btns-container button {
   padding: 0.8rem 1.8rem;
   margin: 1rem;
@@ -102,9 +131,35 @@ section {
   box-shadow: 0px 0px 0px var(--dark-wild-800);
 }
 
+@media (min-width: 460px) {
+  .btns-container {
+    flex-direction: row;
+  }
+}
+
 /* stats */
 .stats-container {
+  width: inherit;
   padding: 1rem 2rem;
   border: 2px solid var(--dark-wild-800);
   align-self: flex-start;
+}
+
+/* about section */
+.about-title {
+  text-align: center;
+}
+.about > div {
+  margin-block: 2rem;
+}
+
+.features-list {
+  list-style: none;
+}
+
+.footer {
+  background-color: transparent;
+  color: var(--secondary-bg);
+  text-align: center;
+  padding: 5px;
 }

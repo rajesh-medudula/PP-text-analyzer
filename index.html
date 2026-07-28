@@ -7,16 +7,29 @@
   <title>Text Analyzer</title>
 </head>
 <body>
+  <header class="header">
+    <h1 class="title">Text Analyzer</h1>
+  </header>
   <main class="main">
     <section class="hero">
-      <h1 class="title">Text Analyzer</h1>
-      <div contenteditable="true" data-placeholder="Type something here..." class="user-text" id="user-input"></div>
+      <div contenteditable="plaintext-only" data-placeholder="Type something here..." class="user-text" id="user-input"></div>
       <div class="stats-container">
         <ul class="stats-list">
-          <li>Character Count: <strong>0000</strong></li>
-          <li>Word Count: <strong>0000</strong></li>
-          <li>Character Count (excluding spaces): <strong>0000</strong></li>
+          <li>Characters: <strong id="charcount">0</strong></li>
+          <li>Characters (no spaces): <strong id="charnospacecount">0</strong></li>
+          <li>Words: <strong id="wordcount">0</strong></li>
+          <li>Sentences: <strong id="sentcount">0</strong></li>
+          <li>Paragraphs: <strong id="paracount">0</strong></li>
+          <li>Vowels: <strong id="vowelcount">0</strong></li>
+          <li>Consonants: <strong id="conscount">0</strong></li>
+          <li>Numbers: <strong id="numcount">0</strong></li>
+          <li>Special Characters: <strong id="specialcount">0</strong></li>
+          <li>Estimated Reading Time: <strong id="esttime">0</strong></li>
         </ul>
+      </div>
+      <div class="notif">
+        <span id="notifClear">Text Cleared!</span>
+        <span id="notifCopy">Text Copied!</span>
       </div>
       <div class="btns-container">
       <button class="primary-btn" id="btn-clear">CLEAR TEXT</button>
@@ -25,7 +38,7 @@
     </section>
     <hr>
     <section class="about">
-      <h2>About Text Analyzer</h2>
+      <h2 class="about-title">About Text Analyzer</h2>
       <div class="about-text-analyzer">
         <h3>What is a Text Analyzer?</h3>
         <p>
@@ -36,24 +49,26 @@ Unlike a basic word counter, a text analyzer offers deeper insights into the str
       <div class="features">
         <h3>Features</h3>
         <ul class="features-list">
-          <li>📄 Character Count</li>
-          <li>📝 Word Count</li>
-          <li>🔤 Character Count (excluding spaces)</li>
-          <li>📚 Sentence Count</li>
-          <li>📑 Paragraph Count</li>
-          <li>🔠 Vowel Count</li>
-          <li>🔡 Consonant Count</li>
-          <li>🔢 Number Count</li>
-          <li>✨ Special Character Count</li>
-          <li>⏱️ Estimated Reading Time</li>
-          <li>📋 Copy Text</li>
-          <li>🗑️ Clear Text</li>
-          <li>⚡ Live Analysis</li>
+          <li>+Character Count</li>
+          <li>+Word Count</li>
+          <li>+Character Count (excluding spaces)</li>
+          <li>+Sentence Count</li>
+          <li>+Paragraph Count</li>
+          <li>+Vowel Count</li>
+          <li>+Consonant Count</li>
+          <li>+Number Count</li>
+          <li>+Special Character Count</li>
+          <li>+Estimated Reading Time</li>
+          <li>+Copy Text</li>
+          <li>+Clear Text</li>
+          <li>+Live Analysis</li>
         </ul>
       </div>
     </section>
   </main>
-
+  <footer class="footer">
+    A practice project Built by <a target="_blank" href="https://rajeshmedudula.vercel.app/">Rajesh↗</a>
+  </footer>
   <script src="main.js"></script>
 </body>
 </html>

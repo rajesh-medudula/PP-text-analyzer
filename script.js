@@ -76,7 +76,7 @@ const getStats = (userInput) => {
 const assignValues = (userWords) => {
   const stats = getStats(userWords);
 
-  charCountEle.textContent = stats.chracter_count;
+  charCountEle.textContent = stats.character_count;
   wordCountEle.textContent = stats.word_count;
   charNoSpaceEle.textContent = stats.char_count_no_space;
   sentCountEle.textContent = stats.sentence_count;
